@@ -30,9 +30,9 @@ export const DEFAULT_FILTERS: stringMap = {
  * Paths at mod-workflow.
  */
 export const BACKEND_PATH: stringMap = {
-  'browse': 'workflows/search',
-  'create': 'workflows/create',
-  'workflow': 'workflows',
+  'browse': 'workflow/workflows/search',
+  'create': 'workflow/workflows/create',
+  'workflow': 'workflow/workflows',
 };
 
 /**
